@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV | Hafizh Salman</title>
+  <style>
+    body{
+      font-family:'Poppins',sans-serif;
+      background:linear-gradient(145deg,#000,#00131d);
+      color:#f1f1f1;
+      display:flex;flex-direction:column;
+      align-items:center;justify-content:center;
+      min-height:100vh;margin:0;
+      animation:fadeInBody .6s ease;
+    }
+    h1{
+      color:#00bcd4;
+      text-shadow:0 0 15px #00bcd4;
+      margin-top:20px;
+    }
+    iframe{
+      width:90%;
+      height:85vh;
+      border:none;
+      border-radius:12px;
+      box-shadow:0 0 25px rgba(0,188,212,0.4);
+      margin-top:20px;
+    }
+    .back-btn{
+      margin:20px 0;
+      padding:12px 25px;
+      border:none;border-radius:25px;
+      background:#00bcd4;color:#fff;
+      cursor:pointer;transition:.3s;
+    }
+    .back-btn:hover{
+      background:#03e9f4;
+      box-shadow:0 0 25px #03e9f4;
+      transform:scale(1.05);
+    }
+    @keyframes fadeInBody{from{opacity:0;}to{opacity:1;}}
+  </style>
+</head>
+<body>
+  <h1>Curriculum Vitae</h1>
+
+  <!-- Ganti dari <img> ke iframe -->
+  <iframe src="cv.pdf"></iframe>
+
+  <button class="back-btn" onclick="window.location.href='index.html'">⬅ Kembali ke Portofolio</button>
+</body>
+</html>
